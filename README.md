@@ -1,5 +1,6 @@
 <h1>Fala aí, eu sou Juan Ferrari</h1>
-<h3>Militar e estudante de TI</h3>
+<h3>Militar e estudante de TI /p
+Entusiasta em CyberSec</h3>
 
 <div>
   <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250" alt="coding gif">
