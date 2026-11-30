@@ -36,7 +36,9 @@ Sou militar e estudante de Sistemas de Informação. Busco minha primeira oportu
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferrarijfm&layout=compact&theme=dark&hide_border=false"/>
 </div>
 ---
-- [EstudoLinux](https://github.com/ferrarijfm/EstudoLinux) reúne minhas anotações sobre processos, permissões, redes e logs. O [laboratório de permissões](https://github.com/ferrarijfm/EstudoLinux/blob/main/labs/lab01-permissions.md) é um ponto de partida prático.
+- [EstudoLinux](https://github.com/ferrarijfm/EstudoLinux) reúne minhas anotações sobre processos, permissões, redes e logs. O [laboratório de permissões]
+
+(https://github.com/ferrarijfm/EstudoLinux/blob/main/labs/lab01-permissions.md) é um ponto de partida prático.
 
 
 - [ToolKitScripts](https://github.com/ferrarijfm/ToolKitScripts) inclui um contador de acessos por IP, um verificador de SHA-256 e um resumo de recursos do sistema. O repositório inclui um log de exemplo para experimentar o contador.
